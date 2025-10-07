@@ -29,8 +29,8 @@ void main() async {
   try {
     // Substitua pelas suas credenciais do Supabase
     await Supabase.initialize(
-      url: 'https://fvhzkbqcvgkglvoqqbge.supabase.co', // Seu Project URL
-      anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ2aHprYnFjdmdrZ2x2b3FxYmdlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTkyNzU1MzEsImV4cCI6MjA3NDg1MTUzMX0.DsbcGJDMD9abYA3CRknZtAVx0zLp0M8RIse-ymSXKBE', // Sua anon key
+      url: 'https://lywikboitgchkjixsthq.supabase.co', // Seu Project URL
+      anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx5d2lrYm9pdGdjaGtqaXhzdGhxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk4NjcwMDEsImV4cCI6MjA3NTQ0MzAwMX0.lqszy0qCE0bESN-OymkPFsdhCv1-J-eCmy-B-Ncf4fc', // Sua anon key
     );
     print('Supabase inicializado com sucesso!');
   } catch (e) {
